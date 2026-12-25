@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en-NG">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Services | Carewell (demo concept)</title>
+    <meta
+      name="description"
+      content="The eight types of appointment at Carewell clinics, who they are for and what to expect. Demo concept by Em &amp; A Studios — fictional clinic, not accepting patients."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f3f7f5" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside class="demo-bar" aria-label="Demo notice">
+      <span>Demo concept by Em &amp; A Studios — fictional clinic, not accepting patients</span>
+    </aside>
+    <header class="site-head" data-head>
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="Carewell, home"
+          ><svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+            <rect width="64" height="64" rx="18" fill="currentColor"></rect>
+            <path
+              d="M42.500 22.500A14 14 0 1 0 42.500 41.500"
+              fill="none"
+              stroke="var(--paper)"
+              stroke-width="7"
+              stroke-linecap="round"
+            ></path>
+            <circle cx="44" cy="32" r="4.500" fill="var(--mint-2)"></circle></svg
+          ><span>Carewell</span></a
+        ><button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>
+          <i aria-hidden="true"></i><span data-menu-label>Menu</span>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <ul>
+            <li><a href="services.html" aria-current="page">Services</a></li>
+            <li><a href="specialists.html">Specialists</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="patient-resources.html">Patient resources</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn small" href="book-an-appointment.html">Book appointment</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-head">
+        <div class="wrap">
+          <span class="eyebrow rise">Services</span>
+          <h1 class="rise" style="--i: 1">Care for every stage of family life.</h1>
+          <div class="lede rise" style="--i: 2">
+            <p>
+              Eight kinds of appointment, offered across five clinics. Each one explains who it is for, how long it takes and what happens
+              on the day.
+            </p>
+          </div>
+          <p class="sample rise" style="--i: 3">Service descriptions are placeholders and general information only, not medical advice.</p>
+        </div>
+      </section>
+      <nav class="jump wrap" aria-label="Services on this page">
+        <ul>
+          <li>
+            <a href="#gp"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M5 3v5a4 4 0 0 0 8 0V3"></path>
+                <path d="M9 12v2a5 5 0 0 0 10 0v-2"></path>
+                <circle cx="19" cy="10" r="2"></circle></svg
+              >Family doctor visits</a
+            >
+          </li>
+          <li>
+            <a href="#children"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <circle cx="12" cy="6" r="3"></circle>
+                <path d="M7 21v-5l-2-3 4-2h6l4 2-2 3v5"></path></svg
+              >Children and young people</a
+            >
+          </li>
+          <li>
+            <a href="#newborn"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <circle cx="12" cy="9" r="6"></circle>
+                <path d="M10 9h.01M14 9h.01M10 12c1 1 3 1 4 0M8 19c1 1.500 2.500 2 4 2s3-.5 4-2"></path></svg
+              >Newborn and baby clinic</a
+            >
+          </li>
+          <li>
+            <a href="#antenatal"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.500-7 10-7 10Z"></path></svg
+              >Antenatal and women’s health</a
+            >
+          </li>
+          <li>
+            <a href="#checks"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"></path></svg
+              >Health checks</a
+            >
+          </li>
+          <li>
+            <a href="#vaccines"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6Z"></path>
+                <path d="m9 12 2 2 4-4"></path></svg
+              >Vaccinations</a
+            >
+          </li>
+          <li>
+            <a href="#reviews"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <rect x="4" y="5" width="16" height="15" rx="2"></rect>
+                <path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"></path></svg
+              >Long-term condition reviews</a
+            >
+          </li>
+          <li>
+            <a href="#pharmacy"
+              ><svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <rect x="3" y="9" width="18" height="7" rx="3.500" transform="rotate(-35 12 12.500)"></rect>
+                <path d="m10 8 5 7"></path></svg
+              >Pharmacy and medicines advice</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div class="wrap svc-list">
+        <article class="svc-row" id="gp" aria-labelledby="gp-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="consult-lagos.webp"
+              alt="A doctor in a white shirt talking with a seated patient across a desk in a Lagos clinic"
+              style="object-position: 40% 40%"
+              loading="lazy"
+              decoding="async"
+              width="1800"
+              height="1200"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M5 3v5a4 4 0 0 0 8 0V3"></path>
+                <path d="M9 12v2a5 5 0 0 0 10 0v-2"></path>
+                <circle cx="19" cy="10" r="2"></circle></svg
+            ></span>
+            <h2 id="gp-h">Family doctor visits</h2>
+            <p class="lede">
+              A family doctor appointment is the place to start for most everyday concerns. You will have time to talk, ask questions and
+              agree on next steps together.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Adults and children of any age. Under-16s come with a parent or guardian.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 20 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Lekki, Wuse, Bodija, GRA</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Adaeze Nwankwo, Dr Tobi Adeyemi, Dr Zainab Bello, Dr Funmilayo Akinola</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>A conversation first, at your pace</li>
+              <li>A clear explanation of any next steps</li>
+              <li>A written summary to take home (placeholder)</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=gp">Book this service<span class="sr">: Family doctor visits</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="children" aria-labelledby="children-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="child-ward.webp"
+              alt="A nurse in a white uniform caring for a young child while a family member watches in a ward"
+              style="object-position: 50% 40%"
+              loading="lazy"
+              decoding="async"
+              width="1800"
+              height="1200"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <circle cx="12" cy="6" r="3"></circle>
+                <path d="M7 21v-5l-2-3 4-2h6l4 2-2 3v5"></path></svg
+            ></span>
+            <h2 id="children-h">Children and young people</h2>
+            <p class="lede">
+              Child-friendly appointments with a clinician used to working with young patients. Rooms are set up so children can sit with
+              the person who brought them.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Babies, children and teenagers, with a parent or guardian.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 20 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Lekki, Bodija, GRA</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Ifeoma Eze, Dr Funmilayo Akinola</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>A calm room and no rush</li>
+              <li>Time for your questions as a parent</li>
+              <li>Help planning any follow-up visits</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=children"
+                >Book this service<span class="sr">: Children and young people</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="newborn" aria-labelledby="newborn-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="newborn.webp"
+              alt="A nurse gently tending to a newborn baby in a clinic cot"
+              style="object-position: 50% 40%"
+              loading="lazy"
+              decoding="async"
+              width="1800"
+              height="1200"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <circle cx="12" cy="9" r="6"></circle>
+                <path d="M10 9h.01M14 9h.01M10 12c1 1 3 1 4 0M8 19c1 1.500 2.500 2 4 2s3-.5 4-2"></path></svg
+            ></span>
+            <h2 id="newborn-h">Newborn and baby clinic</h2>
+            <p class="lede">
+              Regular appointments for babies and their parents in the first year, with routine weighing and checks, and time to talk about
+              feeding, sleep and settling in.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Babies up to 12 months and the adults who care for them.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 30 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Lekki, GRA</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Ifeoma Eze, Amaka Okafor</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>Routine weighing and measuring</li>
+              <li>A record card to keep (placeholder)</li>
+              <li>Reminders for the next visit if you want them</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=newborn"
+                >Book this service<span class="sr">: Newborn and baby clinic</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="antenatal" aria-labelledby="antenatal-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="antenatal.webp"
+              alt="A smiling pregnant woman standing in a bright kitchen with a hand on her bump"
+              style="object-position: 50% 8%"
+              loading="lazy"
+              decoding="async"
+              width="1200"
+              height="1800"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.500-7 10-7 10Z"></path></svg
+            ></span>
+            <h2 id="antenatal-h">Antenatal and women’s health</h2>
+            <p class="lede">
+              Antenatal check-ins through pregnancy and appointments for women’s health at any stage of life. You can ask for a female
+              clinician when you book, where one is available.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Women and people who are pregnant or planning a pregnancy.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 30 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Wuse</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Zainab Bello</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>Private, unhurried appointments</li>
+              <li>A female clinician on request, where available</li>
+              <li>A plan for your next check-in</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=antenatal"
+                >Book this service<span class="sr">: Antenatal and women’s health</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="checks" aria-labelledby="checks-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="health-check.webp"
+              alt="A nurse in blue scrubs measuring blood pressure with a digital monitor"
+              style="object-position: 50% 30%"
+              loading="lazy"
+              decoding="async"
+              width="1200"
+              height="1800"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"></path></svg
+            ></span>
+            <h2 id="checks-h">Health checks</h2>
+            <p class="lede">
+              A routine health check with a nurse, covering measurements such as blood pressure, height and weight, with time afterwards to
+              talk through what they mean.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Adults who would like a routine check, at any age.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 30 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Lekki, Wuse, Bodija, GRA</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Adaeze Nwankwo, Dr Emeka Obi, Amaka Okafor</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>Measurements taken by a nurse</li>
+              <li>An explanation in plain language</li>
+              <li>A copy of your results (placeholder)</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=checks">Book this service<span class="sr">: Health checks</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="vaccines" aria-labelledby="vaccines-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="vaccine.webp"
+              alt="A smiling doctor in a white hijab and coat preparing a vaccination"
+              style="object-position: 50% 30%"
+              loading="lazy"
+              decoding="async"
+              width="1286"
+              height="1800"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6Z"></path>
+                <path d="m9 12 2 2 4-4"></path></svg
+            ></span>
+            <h2 id="vaccines-h">Vaccinations</h2>
+            <p class="lede">
+              Short appointments for routine childhood and adult vaccinations. Bring any vaccination card you already have so the team can
+              update it.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Children with a parent or guardian, and adults.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 15 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Lekki, Wuse, Bodija</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Ifeoma Eze, Amaka Okafor</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>A short, calm appointment</li>
+              <li>Your card updated before you leave</li>
+              <li>A reminder for the next dose if you want one</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=vaccines">Book this service<span class="sr">: Vaccinations</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="reviews" aria-labelledby="reviews-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="bp-check.webp"
+              alt="A health worker checking the blood pressure of a seated man in a Lagos clinic"
+              style="object-position: 55% 40%"
+              loading="lazy"
+              decoding="async"
+              width="1800"
+              height="1200"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <rect x="4" y="5" width="16" height="15" rx="2"></rect>
+                <path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"></path></svg
+            ></span>
+            <h2 id="reviews-h">Long-term condition reviews</h2>
+            <p class="lede">
+              Planned review appointments for people living with an ongoing condition, so you see the same team regularly and know when your
+              next visit is.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Adults who already have a care plan with a Carewell clinician (placeholder).</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 30 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Yaba, Wuse, Bodija, GRA</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Dr Tobi Adeyemi, Dr Emeka Obi, Dr Funmilayo Akinola</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>The same clinician where possible</li>
+              <li>Time to review how things are going</li>
+              <li>Your next review booked before you leave</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=reviews"
+                >Book this service<span class="sr">: Long-term condition reviews</span></a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="svc-row" id="pharmacy" aria-labelledby="pharmacy-h">
+          <div class="svc-photo" data-reveal>
+            <img
+              src="pharmacy.webp"
+              alt="A pharmacist showing a medicine box to a customer in a Lagos pharmacy"
+              style="object-position: 50% 40%"
+              loading="lazy"
+              decoding="async"
+              width="1800"
+              height="1200"
+            />
+          </div>
+          <div class="svc-copy" data-reveal style="--i: 1">
+            <span class="svc-icon"
+              ><svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                <rect x="3" y="9" width="18" height="7" rx="3.500" transform="rotate(-35 12 12.500)"></rect>
+                <path d="m10 8 5 7"></path></svg
+            ></span>
+            <h2 id="pharmacy-h">Pharmacy and medicines advice</h2>
+            <p class="lede">
+              A private conversation with a pharmacist about the medicines you already take: when to take them, how to store them and what
+              to ask your doctor.
+            </p>
+            <dl class="svc-facts">
+              <div>
+                <dt>Who it is for</dt>
+                <dd>Anyone with questions about their medicines. Available at Carewell Wuse.</dd>
+              </div>
+              <div>
+                <dt>Usual length</dt>
+                <dd>About 15 minutes</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Wuse</dd>
+              </div>
+              <div>
+                <dt>With</dt>
+                <dd>Hauwa Musa</dd>
+              </div>
+            </dl>
+            <h3>What to expect</h3>
+            <ul class="ticks">
+              <li>A private space to talk</li>
+              <li>Plain-language explanations</li>
+              <li>A written list to take home (placeholder)</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="book-an-appointment.html?service=pharmacy"
+                >Book this service<span class="sr">: Pharmacy and medicines advice</span></a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+      <section class="wrap" aria-label="Important">
+        <p class="sos">
+          <svg class="icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v6M12 16.500h.01"></path></svg
+          ><span
+            ><b>Not sure which appointment you need?</b> Book a family doctor visit, and the team will guide you. In an emergency, call
+            112.</span
+          >
+        </p>
+      </section>
+      <section class="cta" aria-labelledby="cta-h">
+        <div class="wrap">
+          <div class="cta-box" data-reveal>
+            <div>
+              <h2 id="cta-h">Ready when you are.</h2>
+              <p>Choose a service, a clinic and a time in a few steps. The demo asks only for a first name and never for health details.</p>
+              <div class="actions">
+                <a class="btn light" href="book-an-appointment.html">Book an appointment</a
+                ><a class="btn ghost" href="locations.html">Find a clinic</a>
+              </div>
+            </div>
+            <div class="cta-photo">
+              <img
+                src="mother-baby.webp"
+                alt="A smiling mother in a lace headwrap holding up her baby"
+                style="object-position: 50% 30%"
+                loading="lazy"
+                decoding="async"
+                width="1440"
+                height="1800"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot">
+      <p class="foot-demo">Demo concept by Em &amp; A Studios — fictional clinic, not accepting patients</p>
+      <div class="wrap">
+        <div class="foot-top">
+          <div class="foot-brand">
+            <a class="logo" href="index.html" aria-label="Carewell, home"
+              ><svg class="mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+                <rect width="64" height="64" rx="18" fill="currentColor"></rect>
+                <path
+                  d="M42.500 22.500A14 14 0 1 0 42.500 41.500"
+                  fill="none"
+                  stroke="var(--paper)"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                ></path>
+                <circle cx="44" cy="32" r="4.500" fill="var(--mint-2)"></circle></svg
+              ><span>Carewell</span></a
+            >
+            <p>Family clinics in Lagos, Abuja, Ibadan and Port Harcourt. A fictional brand for a website template.</p>
+            <p class="foot-sos">
+              <b>Not an emergency service.</b> In an emergency, call 112 or go to the nearest hospital emergency department.
+            </p>
+          </div>
+          <nav aria-label="Footer: pages">
+            <h2>Pages</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="specialists.html">Specialists</a></li>
+              <li><a href="locations.html">Locations</a></li>
+              <li><a href="patient-resources.html">Patient resources</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="book-an-appointment.html">Book an appointment</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Footer: services">
+            <h2>Services</h2>
+            <ul>
+              <li><a href="services.html#gp">Family doctor visits</a></li>
+              <li><a href="services.html#children">Children and young people</a></li>
+              <li><a href="services.html#newborn">Newborn and baby clinic</a></li>
+              <li><a href="services.html#antenatal">Antenatal and women’s health</a></li>
+              <li><a href="services.html#checks">Health checks</a></li>
+              <li><a href="services.html#vaccines">Vaccinations</a></li>
+              <li><a href="services.html#reviews">Long-term condition reviews</a></li>
+              <li><a href="services.html#pharmacy">Pharmacy and medicines advice</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Clinics</h2>
+            <ul>
+              <li><a href="locations.html#yaba">Carewell Yaba</a><span>Weekdays 8:00 to 20:00</span></li>
+              <li><a href="locations.html#lekki">Carewell Lekki</a><span>Weekdays 8:00 to 19:00</span></li>
+              <li><a href="locations.html#wuse">Carewell Wuse</a><span>Weekdays 8:00 to 19:00</span></li>
+              <li><a href="locations.html#bodija">Carewell Bodija</a><span>Weekdays 8:00 to 18:00</span></li>
+              <li><a href="locations.html#gra">Carewell GRA</a><span>Weekdays 8:00 to 18:00</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Placeholder contact</h2>
+            <address>+234 000 000 0000<br />hello@carewell.example</address>
+            <p>Phone lines (placeholder): Monday to Saturday, 8:00 to 18:00 WAT</p>
+          </div>
+        </div>
+        <p class="foot-note">
+          Carewell is not a real clinic or healthcare provider. It has no practitioners, clinics or patients, and it gives no medical
+          advice. All names, qualifications, addresses, reviews, hours and service descriptions are placeholders. Photography is from
+          Pexels; the people pictured are not connected with this concept.
+        </p>
+      </div>
+    </footer>
+    <div
+      class="chat"
+      data-chat
+      data-facts='{"services":[{"id":"gp","name":"Family doctor visits","short":"Unhurried visits with a family doctor, for every age.","who":"Adults and children of any age. Under-16s come with a parent or guardian.","length":20},{"id":"children","name":"Children and young people","short":"Appointments planned around children, with time for parents’ questions.","who":"Babies, children and teenagers, with a parent or guardian.","length":20},{"id":"newborn","name":"Newborn and baby clinic","short":"Weighing, routine checks and space to talk in the first months.","who":"Babies up to 12 months and the adults who care for them.","length":30},{"id":"antenatal","name":"Antenatal and women’s health","short":"Antenatal check-ins and women’s health appointments.","who":"Women and people who are pregnant or planning a pregnancy.","length":30},{"id":"checks","name":"Health checks","short":"Routine checks such as blood pressure and weight.","who":"Adults who would like a routine check, at any age.","length":30},{"id":"vaccines","name":"Vaccinations","short":"Childhood and adult vaccinations, by appointment.","who":"Children with a parent or guardian, and adults.","length":15},{"id":"reviews","name":"Long-term condition reviews","short":"Regular, planned reviews if you live with an ongoing condition.","who":"Adults who already have a care plan with a Carewell clinician (placeholder).","length":30},{"id":"pharmacy","name":"Pharmacy and medicines advice","short":"Talk to a pharmacist about how to take your medicines.","who":"Anyone with questions about their medicines. Available at Carewell Wuse.","length":15}],"clinics":[{"id":"yaba","name":"Carewell Yaba","city":"Lagos","area":"Yaba, Lagos Mainland","address":"00 Sample Road, Yaba, Lagos","phone":"+234 000 000 0001","hours":[[8,20],[8,20],[8,20],[8,20],[8,20],[9,16],null],"services":["gp","children","newborn","antenatal","checks","vaccines","reviews"],"access":["Step-free entrance and lift","Baby changing room","Quiet waiting room on request"],"travel":"Placeholder: a short walk from a main bus stop. Limited parking at the rear."},{"id":"lekki","name":"Carewell Lekki","city":"Lagos","area":"Lekki Phase 1, Lagos","address":"00 Example Avenue, Lekki Phase 1, Lagos","phone":"+234 000 000 0002","hours":[[8,19],[8,19],[8,19],[8,19],[8,19],[9,15],[12,16]],"services":["gp","children","newborn","checks","vaccines"],"access":["Step-free entrance","Children’s play corner","On-site parking (placeholder)"],"travel":"Placeholder: off the main expressway, with parking in front of the building."},{"id":"wuse","name":"Carewell Wuse","city":"Abuja","area":"Wuse 2, Abuja","address":"00 Placeholder Crescent, Wuse 2, Abuja","phone":"+234 000 000 0003","hours":[[8,19],[8,19],[8,19],[8,19],[8,19],[9,14],null],"services":["gp","antenatal","checks","reviews","pharmacy","vaccines"],"access":["Step-free entrance and lift","Pharmacy counter on the ground floor","Prayer room"],"travel":"Placeholder: in a quiet street close to the main market. Taxi drop-off at the door."},{"id":"bodija","name":"Carewell Bodija","city":"Ibadan","area":"Bodija, Ibadan","address":"00 Demo Street, Bodija, Ibadan","phone":"+234 000 000 0004","hours":[[8,18],[8,18],[8,18],[8,18],[8,18],[9,13],null],"services":["gp","children","checks","reviews","vaccines"],"access":["Ground-floor clinic","Parking in the compound (placeholder)","Yoruba-speaking front desk"],"travel":"Placeholder: inside a residential compound, signposted from the main road."},{"id":"gra","name":"Carewell GRA","city":"Port Harcourt","area":"Old GRA, Port Harcourt","address":"00 Sample Close, Old GRA, Port Harcourt","phone":"+234 000 000 0005","hours":[[8,18],[8,18],[8,18],[8,18],[8,18],[9,14],null],"services":["gp","children","newborn","reviews","checks"],"access":["Step-free entrance","Baby changing room","Generator backup (placeholder)"],"travel":"Placeholder: on a tree-lined street, with parking along the front."}],"specialists":[{"id":"adaeze","name":"Dr Adaeze Nwankwo","role":"Family doctor","services":["gp","checks"],"clinics":["yaba","lekki"],"languages":["English","Igbo"],"days":[0,1,3,5]},{"id":"tobi","name":"Dr Tobi Adeyemi","role":"Family doctor","services":["gp","reviews"],"clinics":["bodija","yaba"],"languages":["English","Yoruba"],"days":[0,2,3,4]},{"id":"ifeoma","name":"Dr Ifeoma Eze","role":"Children’s doctor","services":["children","newborn","vaccines"],"clinics":["lekki","gra"],"languages":["English","Igbo","Nigerian Pidgin"],"days":[0,1,2,4,6]},{"id":"emeka","name":"Dr Emeka Obi","role":"Physician, long-term care","services":["reviews","checks"],"clinics":["wuse","gra"],"languages":["English","Igbo"],"days":[1,2,3,5]},{"id":"zainab","name":"Dr Zainab Bello","role":"Women’s health doctor","services":["antenatal","gp"],"clinics":["wuse","yaba"],"languages":["English","Hausa"],"days":[0,1,3,4]},{"id":"amaka","name":"Amaka Okafor","role":"Nurse practitioner","services":["vaccines","checks","newborn"],"clinics":["yaba","lekki"],"languages":["English","Igbo","Yoruba"],"days":[0,1,2,3,4,5]},{"id":"funmilayo","name":"Dr Funmilayo Akinola","role":"Clinical lead, family doctor","services":["gp","children","reviews"],"clinics":["bodija"],"languages":["English","Yoruba"],"days":[0,1,2,3,4]},{"id":"hauwa","name":"Hauwa Musa","role":"Pharmacist","services":["pharmacy"],"clinics":["wuse"],"languages":["English","Hausa"],"days":[0,1,2,3,4,5]}]}'
+    >
+      <section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden>
+        <div class="chat-head">
+          <span class="chat-mark" aria-hidden="true"></span>
+          <div>
+            <h2 id="chat-h">Ask Carewell</h2>
+            <p>Demo assistant · no medical advice</p>
+          </div>
+          <button type="button" class="chat-reset" data-chat-reset>Start again</button
+          ><button type="button" class="chat-x" aria-label="Close chat" data-chat-close>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+          </button>
+        </div>
+        <div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div>
+        <div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div>
+        <form data-chat-form>
+          <label class="sr" for="chat-q">Ask about appointments, clinics or opening hours</label
+          ><input id="chat-q" type="text" maxlength="200" placeholder="When is Yaba open?" autocomplete="off" /><button
+            type="submit"
+            aria-label="Send"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+          </button>
+        </form>
+        <p class="chat-note">
+          Scripted demo. Please do not share health details. Nothing you type is sent or saved, and the chat clears when you leave the page.
+        </p>
+      </section>
+      <button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-9l-5 4v-4H4z"></path></svg><span>Ask Carewell</span></button
+      ><template data-chat-parts
+        ><a href="services.html#gp" data-link="svc:gp">About family doctor visits</a
+        ><a href="book-an-appointment.html?service=gp" data-link="book-svc:gp">Book family doctor visits</a
+        ><a href="services.html#children" data-link="svc:children">About children and young people</a
+        ><a href="book-an-appointment.html?service=children" data-link="book-svc:children">Book children and young people</a
+        ><a href="services.html#newborn" data-link="svc:newborn">About newborn and baby clinic</a
+        ><a href="book-an-appointment.html?service=newborn" data-link="book-svc:newborn">Book newborn and baby clinic</a
+        ><a href="services.html#antenatal" data-link="svc:antenatal">About antenatal and women’s health</a
+        ><a href="book-an-appointment.html?service=antenatal" data-link="book-svc:antenatal">Book antenatal and women’s health</a
+        ><a href="services.html#checks" data-link="svc:checks">About health checks</a
+        ><a href="book-an-appointment.html?service=checks" data-link="book-svc:checks">Book health checks</a
+        ><a href="services.html#vaccines" data-link="svc:vaccines">About vaccinations</a
+        ><a href="book-an-appointment.html?service=vaccines" data-link="book-svc:vaccines">Book vaccinations</a
+        ><a href="services.html#reviews" data-link="svc:reviews">About long-term condition reviews</a
+        ><a href="book-an-appointment.html?service=reviews" data-link="book-svc:reviews">Book long-term condition reviews</a
+        ><a href="services.html#pharmacy" data-link="svc:pharmacy">About pharmacy and medicines advice</a
+        ><a href="book-an-appointment.html?service=pharmacy" data-link="book-svc:pharmacy">Book pharmacy and medicines advice</a
+        ><a href="locations.html#yaba" data-link="clinic:yaba">See Carewell Yaba</a
+        ><a href="book-an-appointment.html?clinic=yaba" data-link="book-clinic:yaba">Book at Yaba</a
+        ><a href="locations.html#lekki" data-link="clinic:lekki">See Carewell Lekki</a
+        ><a href="book-an-appointment.html?clinic=lekki" data-link="book-clinic:lekki">Book at Lekki</a
+        ><a href="locations.html#wuse" data-link="clinic:wuse">See Carewell Wuse</a
+        ><a href="book-an-appointment.html?clinic=wuse" data-link="book-clinic:wuse">Book at Wuse</a
+        ><a href="locations.html#bodija" data-link="clinic:bodija">See Carewell Bodija</a
+        ><a href="book-an-appointment.html?clinic=bodija" data-link="book-clinic:bodija">Book at Bodija</a
+        ><a href="locations.html#gra" data-link="clinic:gra">See Carewell GRA</a
+        ><a href="book-an-appointment.html?clinic=gra" data-link="book-clinic:gra">Book at GRA</a
+        ><a href="specialists.html#adaeze" data-link="doc:adaeze">Dr Adaeze Nwankwo’s profile</a
+        ><a href="book-an-appointment.html?specialist=adaeze" data-link="book-doc:adaeze">Book with Dr Adaeze Nwankwo</a
+        ><a href="specialists.html#tobi" data-link="doc:tobi">Dr Tobi Adeyemi’s profile</a
+        ><a href="book-an-appointment.html?specialist=tobi" data-link="book-doc:tobi">Book with Dr Tobi Adeyemi</a
+        ><a href="specialists.html#ifeoma" data-link="doc:ifeoma">Dr Ifeoma Eze’s profile</a
+        ><a href="book-an-appointment.html?specialist=ifeoma" data-link="book-doc:ifeoma">Book with Dr Ifeoma Eze</a
+        ><a href="specialists.html#emeka" data-link="doc:emeka">Dr Emeka Obi’s profile</a
+        ><a href="book-an-appointment.html?specialist=emeka" data-link="book-doc:emeka">Book with Dr Emeka Obi</a
+        ><a href="specialists.html#zainab" data-link="doc:zainab">Dr Zainab Bello’s profile</a
+        ><a href="book-an-appointment.html?specialist=zainab" data-link="book-doc:zainab">Book with Dr Zainab Bello</a
+        ><a href="specialists.html#amaka" data-link="doc:amaka">Amaka Okafor’s profile</a
+        ><a href="book-an-appointment.html?specialist=amaka" data-link="book-doc:amaka">Book with Amaka Okafor</a
+        ><a href="specialists.html#funmilayo" data-link="doc:funmilayo">Dr Funmilayo Akinola’s profile</a
+        ><a href="book-an-appointment.html?specialist=funmilayo" data-link="book-doc:funmilayo">Book with Dr Funmilayo Akinola</a
+        ><a href="specialists.html#hauwa" data-link="doc:hauwa">Hauwa Musa’s profile</a
+        ><a href="book-an-appointment.html?specialist=hauwa" data-link="book-doc:hauwa">Book with Hauwa Musa</a
+        ><a href="book-an-appointment.html" data-link="book">Try the demo booking</a
+        ><a href="services.html" data-link="services">All services</a><a href="specialists.html" data-link="team">Meet the specialists</a
+        ><a href="locations.html" data-link="locations">Clinic locations</a
+        ><a href="locations.html#hrs-h" data-link="hours">Opening hours</a
+        ><a href="patient-resources.html#before" data-link="before">Before your visit</a
+        ><a href="patient-resources.html#paying" data-link="paying">Paying for care</a
+        ><a href="patient-resources.html#privacy" data-link="privacy">Your privacy</a
+        ><a href="patient-resources.html#access" data-link="access">Languages and access</a
+        ><a href="patient-resources.html#faqs" data-link="faqs">Common questions</a
+        ><a href="contact.html" data-link="contact">Contact page</a><a href="about.html" data-link="about">About Carewell</a></template
+      >
+    </div>
+  </body>
+</html>
